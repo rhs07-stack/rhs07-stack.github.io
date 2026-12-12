@@ -1,0 +1,45 @@
+Rakibul Hasan Cium | GitHub Pages guide
+
+Tomar GitHub account: rhs07-stack
+Repository-r exact naam: rhs07-stack.github.io
+Publish hole address: https://rhs07-stack.github.io/
+
+Prothombar publish (computer theke)
+1. ZIP extract koro. Je folder-e index.html dekhte pachcho, sheta kholo.
+2. GitHub-e rhs07-stack diye login kore https://github.com/new kholo.
+   Repository name dao rhs07-stack.github.io, Public select koro,
+   Add README on kore Create repository chapo. Ei naame repo age theke
+   thakle shetai kholo, ager file update korar age ekta backup nao.
+3. Repo-te Add file > Upload files chapo. Extract kora folder-er bhitor
+   theke index.html, styles.css, portfolio.js ar puro assets folder eksathe
+   drag koro. .nojekyll file-ta dekhte pele setao dao. Sheshe Commit changes.
+   Repo-r Code tab khulle shorashori index.html dekha jete hobe.
+4. Settings > Pages > Build and deployment > Source > Deploy from a branch.
+   Branch main, folder /(root) select kore Save chapo.
+5. Deployment shesh hole Settings > Pages > Visit site chapo. Prothom
+   publication-e 10 minute porjonto lagte pare. Ekta private browser window-e
+   link-ta khule dekho jate visitor hisebe mobile layout ar CV check hoy.
+
+Pore update
+- About, experience, contact ba boi: Code tab-e index.html > pencil icon.
+  Boi jog korle assets/books-e cover upload kore existing book card-er moto
+  ekta entry, Google link ar All count update koro.
+- Rong, spacing ba animation: styles.css. Interaction: portfolio.js.
+- CV download: assets folder-e eki filename-e notun PDF upload koro.
+  On-page CV preview-r jonno oi folder-e cv-ai-page-1.webp ba
+  cv-textile-page-1.webp / cv-textile-page-2.webp update koro. Page count,
+  text ba link bodlale index.html-e corresponding CV dialog-tao edit koro.
+- Protibar main-e Commit changes korle GitHub Pages abar publish korbe.
+  Ei ChatGPT Sites copy ar GitHub copy alada. Pore ekhane edit korale
+  update kora file-gulo GitHub-eo upload korte hobe.
+- Backup nite repository-te Code > Download ZIP. Bhul edit hole History
+  theke ager version-er file dekhe restore kore abar commit korte paro.
+- Hosting-er settings tomar GitHub account-e. Portfolio dekhar jonno
+  visitors-der login lage na.
+
+GitHub Free-te public personal portfolio-r github.io hosting ekhon free.
+100 jon portfolio dekhle shadharon bhabe ei static site-er jonno chinta nei.
+GitHub-er published site limit 1 GB, monthly bandwidth soft limit 100 GB.
+Bhobishyoter pricing, uptime ba shob browser-er behaviour guarantee kora jay na.
+Docs: https://docs.github.com/en/pages/quickstart
+Limits: https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
